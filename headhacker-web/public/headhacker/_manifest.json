@@ -1,0 +1,464 @@
+{
+ "public/headhacker/brand/hh_brand_icon_v01.svg": {
+  "code": "F01",
+  "file": "public/headhacker/brand/hh_brand_icon_v01.svg",
+  "bytes": 458,
+  "status": "dibuat",
+  "note": "ikon saja 64\u00d764, satu warna kertas-berita + aksen biru-monitor"
+ },
+ "public/headhacker/brand/hh_brand_icon_gelap_v01.svg": {
+  "code": "F01",
+  "file": "public/headhacker/brand/hh_brand_icon_gelap_v01.svg",
+  "bytes": 409,
+  "status": "dibuat",
+  "note": "varian untuk latar kertas-berita"
+ },
+ "public/headhacker/brand/hh_brand_logo_v01.svg": {
+  "code": "F01",
+  "file": "public/headhacker/brand/hh_brand_logo_v01.svg",
+  "bytes": 662,
+  "status": "dibuat",
+  "note": "lockup horizontal 520\u00d796; <text> pakai Archivo \u2014 outline sebelum produksi"
+ },
+ "public/headhacker/brand/hh_brand_logo_gelap_v01.svg": {
+  "code": "F01",
+  "file": "public/headhacker/brand/hh_brand_logo_gelap_v01.svg",
+  "bytes": 439,
+  "status": "dibuat",
+  "note": "lockup untuk latar kertas-berita"
+ },
+ "public/headhacker/chars/hh_char_emblem_silentwatch_v01.svg": {
+  "code": "G04",
+  "file": "public/headhacker/chars/hh_char_emblem_silentwatch_v01.svg",
+  "bytes": 526,
+  "status": "dibuat",
+  "note": "iris diafragma 6 bilah, monokrom currentColor, 64\u00d764"
+ },
+ "public/headhacker/icons/hh_ui_lock_v01.svg": {
+  "code": "U01",
+  "file": "public/headhacker/icons/hh_ui_lock_v01.svg",
+  "bytes": 347,
+  "status": "dibuat",
+  "note": "24\u00d724, stroke 2, currentColor; aria-label Terkunci"
+ },
+ "public/headhacker/icons/hh_ui_unlock_v01.svg": {
+  "code": "U02",
+  "file": "public/headhacker/icons/hh_ui_unlock_v01.svg",
+  "bytes": 348,
+  "status": "dibuat",
+  "note": "pasangan U01, batang terangkat"
+ },
+ "public/headhacker/icons/hh_ui_found_v01.svg": {
+  "code": "U03",
+  "file": "public/headhacker/icons/hh_ui_found_v01.svg",
+  "bytes": 261,
+  "status": "dibuat",
+  "note": "centang di dalam lingkaran tipis"
+ },
+ "public/headhacker/icons/hh_ui_sound_on_v01.svg": {
+  "code": "U04",
+  "file": "public/headhacker/icons/hh_ui_sound_on_v01.svg",
+  "bytes": 316,
+  "status": "dibuat",
+  "note": "pengeras suara dengan gelombang"
+ },
+ "public/headhacker/icons/hh_ui_mute_v01.svg": {
+  "code": "U04",
+  "file": "public/headhacker/icons/hh_ui_mute_v01.svg",
+  "bytes": 279,
+  "status": "dibuat",
+  "note": "gelombang hilang, garis miring; bukan warna merah"
+ },
+ "public/headhacker/icons/hh_ui_hotspot_ring_v01.svg": {
+  "code": "U05",
+  "file": "public/headhacker/icons/hh_ui_hotspot_ring_v01.svg",
+  "bytes": 221,
+  "status": "dibuat",
+  "note": "48\u00d748, cincin biru-monitor, titik kertas-berita; denyut diatur CSS (1,8 s)"
+ },
+ "public/headhacker/icons/hh_ui_skip_intro_v01.svg": {
+  "code": "U06",
+  "file": "public/headhacker/icons/hh_ui_skip_intro_v01.svg",
+  "bytes": 263,
+  "status": "dibuat",
+  "note": "segitiga ganda ke kanan; tombol ditambah teks Lewati intro"
+ },
+ "public/headhacker/mask/hh_mask_lens_standar_v01.svg": {
+  "code": "T01",
+  "file": "public/headhacker/mask/hh_mask_lens_standar_v01.svg",
+  "bytes": 295,
+  "status": "dibuat",
+  "note": "kanvas 1024, lensa di jangkar {512,400}; glint satu bentuk biru-monitor"
+ },
+ "public/headhacker/mask/hh_mask_lens_inframerah_v01.svg": {
+  "code": "T01",
+  "file": "public/headhacker/mask/hh_mask_lens_inframerah_v01.svg",
+  "bytes": 367,
+  "status": "dibuat",
+  "note": "cincin rec tipis di tepi lensa"
+ },
+ "public/headhacker/mask/hh_mask_lens_retak_v01.svg": {
+  "code": "T01",
+  "file": "public/headhacker/mask/hh_mask_lens_retak_v01.svg",
+  "bytes": 442,
+  "status": "dibuat",
+  "note": "garis retak kertas-berita (tinta di atas kaca #0C1418 tidak terbaca)"
+ },
+ "public/headhacker/mask/hh_mask_antena_tegak_v01.svg": {
+  "code": "T02",
+  "file": "public/headhacker/mask/hh_mask_antena_tegak_v01.svg",
+  "bytes": 393,
+  "status": "dibuat",
+  "note": "satu batang, jangkar {690,250}, tinggi 136 satuan (\u2264 1/2 tinggi topeng)"
+ },
+ "public/headhacker/mask/hh_mask_antena_sayap_v01.svg": {
+  "code": "T02",
+  "file": "public/headhacker/mask/hh_mask_antena_sayap_v01.svg",
+  "bytes": 347,
+  "status": "dibuat",
+  "note": "dua batang miring, jangkar sama"
+ },
+ "public/headhacker/mask/hh_mask_pita_biru_v01.svg": {
+  "code": "T03",
+  "file": "public/headhacker/mask/hh_mask_pita_biru_v01.svg",
+  "bytes": 195,
+  "status": "dibuat",
+  "note": "pita melintang pelipis y\u2248310\u2013348, biru-monitor"
+ },
+ "public/headhacker/mask/hh_mask_pita_beton_v01.svg": {
+  "code": "T03",
+  "file": "public/headhacker/mask/hh_mask_pita_beton_v01.svg",
+  "bytes": 205,
+  "status": "dibuat",
+  "note": "pita melintang pelipis y\u2248310\u2013348, beton-basah lebih muda"
+ },
+ "public/headhacker/mask/hh_mask_pita_sodium_v01.svg": {
+  "code": "T03",
+  "file": "public/headhacker/mask/hh_mask_pita_sodium_v01.svg",
+  "bytes": 195,
+  "status": "dibuat",
+  "note": "pita melintang pelipis y\u2248310\u2013348, lampu-sodium"
+ },
+ "public/headhacker/journal/hh_journal_stempel_classified_v01.svg": {
+  "code": "J03",
+  "file": "public/headhacker/journal/hh_journal_stempel_classified_v01.svg",
+  "bytes": 411,
+  "status": "dibuat",
+  "note": "tinta #0C1418, bingkai"
+ },
+ "public/headhacker/journal/hh_journal_stempel_classified_rec_v01.svg": {
+  "code": "J03",
+  "file": "public/headhacker/journal/hh_journal_stempel_classified_rec_v01.svg",
+  "bytes": 429,
+  "status": "dibuat",
+  "note": "rec, hanya untuk Sector 7"
+ },
+ "public/headhacker/journal/hh_journal_stempel_redacted_v01.svg": {
+  "code": "J03",
+  "file": "public/headhacker/journal/hh_journal_stempel_redacted_v01.svg",
+  "bytes": 322,
+  "status": "dibuat",
+  "note": "tanpa bingkai"
+ },
+ "public/headhacker/journal/hh_journal_sticky_v01.svg": {
+  "code": "J05",
+  "file": "public/headhacker/journal/hh_journal_sticky_v01.svg",
+  "bytes": 296,
+  "status": "dibuat",
+  "note": "256\u00d7256, sudut terlipat; teks di luar SVG memakai Public Sans"
+ },
+ "public/headhacker/journal/hh_journal_sticky_gelap_v01.svg": {
+  "code": "J05",
+  "file": "public/headhacker/journal/hh_journal_sticky_gelap_v01.svg",
+  "bytes": 302,
+  "status": "dibuat",
+  "note": "varian lebih gelap"
+ },
+ "public/headhacker/audio/hh_audio_amb_hujan_v01.wav": {
+  "code": "K01",
+  "file": "public/headhacker/audio/hh_audio_amb_hujan_v01.wav",
+  "bytes": 5292044,
+  "status": "sebagian",
+  "note": "WAV stereo 30 dtk; OGG/Opus belum (ffmpeg tidak ada)"
+ },
+ "public/headhacker/audio/hh_audio_amb_kota_v01.wav": {
+  "code": "K02",
+  "file": "public/headhacker/audio/hh_audio_amb_kota_v01.wav",
+  "bytes": 3528044,
+  "status": "sebagian",
+  "note": "WAV mono 40 dtk; sirine samar di detik 14\u201319; OGG belum"
+ },
+ "public/headhacker/audio/hh_audio_crt_hum_v01.wav": {
+  "code": "K03",
+  "file": "public/headhacker/audio/hh_audio_crt_hum_v01.wav",
+  "bytes": 441044,
+  "status": "sebagian",
+  "note": "loop 5 dtk (275 siklus 55 Hz = bulat), desis listrik tipis; WAV melebihi anggaran -> perlu OGG/Opus"
+ },
+ "public/headhacker/audio/hh_audio_ui_klik_v01.wav": {
+  "code": "K04",
+  "file": "public/headhacker/audio/hh_audio_ui_klik_v01.wav",
+  "bytes": 5336,
+  "status": "dibuat",
+  "note": "60 ms, kering tanpa gema, puncak \u22123 dBFS"
+ },
+ "public/headhacker/audio/hh_audio_ui_hover_v01.wav": {
+  "code": "K05",
+  "file": "public/headhacker/audio/hh_audio_ui_hover_v01.wav",
+  "bytes": 3130,
+  "status": "dibuat",
+  "note": "35 ms, lebih tinggi & pelan dari K04"
+ },
+ "public/headhacker/audio/hh_audio_chime_discovery_v01.wav": {
+  "code": "K06",
+  "file": "public/headhacker/audio/hh_audio_chime_discovery_v01.wav",
+  "bytes": 52964,
+  "status": "dibuat",
+  "note": "600 ms, C5 \u2192 G5, hangat (satu-satunya SFX yang enak didengar)"
+ },
+ "public/headhacker/audio/hh_audio_halaman_v01.wav": {
+  "code": "K07",
+  "file": "public/headhacker/audio/hh_audio_halaman_v01.wav",
+  "bytes": 28268,
+  "status": "dibuat",
+  "note": "320 ms, desis kertas (noise tersaring), bukan bunyi digital"
+ },
+ "public/headhacker/audio/hh_audio_terminal_ketik_v01.wav": {
+  "code": "K08",
+  "file": "public/headhacker/audio/hh_audio_terminal_ketik_v01.wav",
+  "bytes": 132344,
+  "status": "sebagian",
+  "note": "loop 1,5 dtk, 9 ketukan mekanik pelan; WAV melebihi anggaran -> perlu OGG/Opus"
+ },
+ "public/headhacker/audio/hh_audio_pintu_derit_v01.wav": {
+  "code": "K09",
+  "file": "public/headhacker/audio/hh_audio_pintu_derit_v01.wav",
+  "bytes": 88244,
+  "status": "dibuat",
+  "note": "1000 ms, logam tua satu nada turun, tanpa jumpscare"
+ },
+ "public/headhacker/audio/hh_audio_bgm_loop_v01.wav": {
+  "code": "K10",
+  "file": "public/headhacker/audio/hh_audio_bgm_loop_v01.wav",
+  "bytes": 5292044,
+  "status": "sebagian",
+  "note": "WAV mono 60 dtk (pad A2/E3/C4 + motif naik); OGG belum"
+ },
+ "public/headhacker/audio/hh_audio_paket_v01.wav": {
+  "code": "K11",
+  "file": "public/headhacker/audio/hh_audio_paket_v01.wav",
+  "bytes": 57374,
+  "status": "dibuat",
+  "note": "650 ms: lakban (noise), kardus (thud 95 Hz), denting logam 1,76 kHz"
+ },
+ "public/headhacker/brand/favicon.ico": {
+  "code": "F02",
+  "file": "public/headhacker/brand/favicon.ico",
+  "bytes": 1964,
+  "status": "dibuat",
+  "note": "32/16 px, turunan ikon F01"
+ },
+ "public/headhacker/brand/icon-192.png": {
+  "code": "F02",
+  "file": "public/headhacker/brand/icon-192.png",
+  "bytes": 6718,
+  "status": "dibuat",
+  "note": "manifest PWA"
+ },
+ "public/headhacker/brand/icon-512.png": {
+  "code": "F02",
+  "file": "public/headhacker/brand/icon-512.png",
+  "bytes": 2659,
+  "status": "dibuat",
+  "note": "manifest PWA"
+ },
+ "public/headhacker/brand/apple-touch-icon.png": {
+  "code": "F02",
+  "file": "public/headhacker/brand/apple-touch-icon.png",
+  "bytes": 6663,
+  "status": "dibuat",
+  "note": "180\u00d7180"
+ },
+ "public/headhacker/brand/hh_brand_og_v01.png": {
+  "code": "F03",
+  "file": "public/headhacker/brand/hh_brand_og_v01.png",
+  "bytes": 36988,
+  "status": "dibuat",
+  "note": "1200\u00d7630, judul kiri + ikon kanan, teks di dalam 80% tengah"
+ },
+ "public/headhacker/chars/hh_char_avatar_operator_v01.png": {
+  "code": "G03",
+  "file": "public/headhacker/chars/hh_char_avatar_operator_v01.png",
+  "bytes": 4760,
+  "status": "dibuat",
+  "note": "512\u00d7512 transparan, tanpa wajah, biru-monitor di atas malam-hujan"
+ },
+ "public/headhacker/chars/hh_char_avatar_operator_r_v01.png": {
+  "code": "G03",
+  "file": "public/headhacker/chars/hh_char_avatar_operator_r_v01.png",
+  "bytes": 5633,
+  "status": "dibuat",
+  "note": "salinan geser kanal untuk glitch CSS"
+ },
+ "public/headhacker/chars/hh_char_avatar_operator_b_v01.png": {
+  "code": "G03",
+  "file": "public/headhacker/chars/hh_char_avatar_operator_b_v01.png",
+  "bytes": 5734,
+  "status": "dibuat",
+  "note": "salinan geser kanal untuk glitch CSS"
+ },
+ "public/headhacker/screen/hh_screen_noise_tile_v01.webp": {
+  "code": "E02",
+  "file": "public/headhacker/screen/hh_screen_noise_tile_v01.webp",
+  "bytes": 42340,
+  "status": "dibuat",
+  "note": "tile 256\u00d7256 grain RGBA, alpha 26 \u2248 0,10 (WebP agar \u2264 80 KB)"
+ },
+ "public/headhacker/screen/hh_screen_overlay_v01.png": {
+  "code": "E02",
+  "file": "public/headhacker/screen/hh_screen_overlay_v01.png",
+  "bytes": 9798,
+  "status": "dibuat",
+  "note": "1280\u00d7720 transparan: timecode kiri atas, REC kanan atas, nomor kamera kanan bawah"
+ },
+ "public/headhacker/journal/hh_journal_kertas_tile_v01.webp": {
+  "code": "J01",
+  "file": "public/headhacker/journal/hh_journal_kertas_tile_v01.webp",
+  "bytes": 5884,
+  "status": "dibuat",
+  "note": "tile 512\u00d7512 seamless (noise acak rendah), overlay opacity 0,05\u20130,08 (WebP agar \u2264 80 KB)"
+ },
+ "public/headhacker/journal/hh_journal_sector7_v01.png": {
+  "code": "J06",
+  "file": "public/headhacker/journal/hh_journal_sector7_v01.png",
+  "bytes": 660851,
+  "status": "dibuat",
+  "note": "1200\u00d71600; sensor berupa bidang #0C1418, bukan blur; tidak ada isi asli di berkas"
+ },
+ "public/headhacker/world/hh_world_kartu_registri_v01.png": {
+  "code": "L04",
+  "file": "public/headhacker/world/hh_world_kartu_registri_v01.png",
+  "bytes": 31961,
+  "status": "dibuat",
+  "note": "1024\u00d7648; barcode dekoratif (tidak memuat data); chip sodium; tanpa arti NVR-0741"
+ },
+ "public/headhacker/world/hh_world_poster_emas_v01.png": {
+  "code": "L02",
+  "file": "public/headhacker/world/hh_world_poster_emas_v01.png",
+  "bytes": 50748,
+  "status": "dibuat",
+  "note": "1024\u00d71536, poster fiktif datar; tanpa simbol/lembaga/pejabat nyata"
+ },
+ "public/headhacker/chars/hh_char_topeng_utuh_v01.png": {
+  "code": "G02",
+  "file": "public/headhacker/chars/hh_char_topeng_utuh_v01.png",
+  "bytes": 15138,
+  "status": "dibuat",
+  "note": "1024\u00d71024 transparan, posisi & pencahayaan identik antar varian"
+ },
+ "public/headhacker/chars/hh_char_topeng_kerok_v01.png": {
+  "code": "G02",
+  "file": "public/headhacker/chars/hh_char_topeng_kerok_v01.png",
+  "bytes": 15578,
+  "status": "dibuat",
+  "note": "1024\u00d71024 transparan, posisi & pencahayaan identik antar varian"
+ },
+ "public/headhacker/chars/hh_char_topeng_retak_v01.png": {
+  "code": "G02",
+  "file": "public/headhacker/chars/hh_char_topeng_retak_v01.png",
+  "bytes": 15936,
+  "status": "dibuat",
+  "note": "1024\u00d71024 transparan, posisi & pencahayaan identik antar varian"
+ },
+ "public/headhacker/chars/hh_char_concept_head_v01.png": {
+  "code": "G01",
+  "file": "public/headhacker/chars/hh_char_concept_head_v01.png",
+  "bytes": 141392,
+  "status": "dibuat",
+  "note": "3000\u00d72000: depan/samping/belakang + 3 sketsa ekspresi; versi vektor belum"
+ },
+ "public/headhacker/world/hh_world_skyline_l01_v01.webp": {
+  "code": "L01",
+  "file": "public/headhacker/world/hh_world_skyline_l01_v01.webp",
+  "bytes": 39200,
+  "status": "dibuat",
+  "note": "2560\u00d71080 komposit; 3 lapisan terpisah (jauh/sedang/dekat) tersedia sebagai PNG transparan"
+ },
+ "public/headhacker/world/hh_world_skyline_lapisan_jauh_v01.png": {
+  "code": "L01",
+  "file": "public/headhacker/world/hh_world_skyline_lapisan_jauh_v01.png",
+  "bytes": 12107,
+  "status": "dibuat",
+  "note": "lapisan transparan 2560\u00d71080"
+ },
+ "public/headhacker/world/hh_world_skyline_lapisan_sedang_v01.png": {
+  "code": "L01",
+  "file": "public/headhacker/world/hh_world_skyline_lapisan_sedang_v01.png",
+  "bytes": 16086,
+  "status": "dibuat",
+  "note": "lapisan transparan 2560\u00d71080"
+ },
+ "public/headhacker/world/hh_world_skyline_lapisan_dekat_v01.png": {
+  "code": "L01",
+  "file": "public/headhacker/world/hh_world_skyline_lapisan_dekat_v01.png",
+  "bytes": 12666,
+  "status": "dibuat",
+  "note": "lapisan transparan 2560\u00d71080"
+ },
+ "public/headhacker/shop/hh_shop_kaos_v01.webp": {
+  "code": "M01",
+  "file": "public/headhacker/shop/hh_shop_kaos_v01.webp",
+  "bytes": 8044,
+  "status": "dibuat",
+  "note": "1200\u00d71200; kaos beton-basah, wordmark dada kiri, tanpa model"
+ },
+ "public/headhacker/shop/hh_shop_poster_v01.webp": {
+  "code": "M02",
+  "file": "public/headhacker/shop/hh_shop_poster_v01.webp",
+  "bytes": 23130,
+  "status": "dibuat",
+  "note": "1200\u00d71200; poster L02 di dinding beton-basah, satu pin"
+ },
+ "public/headhacker/shop/hh_shop_stiker_v01.webp": {
+  "code": "M03",
+  "file": "public/headhacker/shop/hh_shop_stiker_v01.webp",
+  "bytes": 33352,
+  "status": "dibuat",
+  "note": "1200\u00d71200; 4 potongan stiker di atas kertas-berita dengan garis potong putus-putus"
+ },
+ "public/headhacker/shop/hh_shop_wallpaper_pack_v01.webp": {
+  "code": "M04",
+  "file": "public/headhacker/shop/hh_shop_wallpaper_pack_v01.webp",
+  "bytes": 27064,
+  "status": "dibuat",
+  "note": "1200\u00d71200; kisi 2\u00d72 dari L01, A07, B01, A01 (label ditulis UI)"
+ },
+ "public/headhacker/shop/hh_shop_art_pack_v01.webp": {
+  "code": "M05",
+  "file": "public/headhacker/shop/hh_shop_art_pack_v01.webp",
+  "bytes": 46700,
+  "status": "dibuat",
+  "note": "1200\u00d71200; tumpukan concept sheet, poster, topeng di atas meja kardus"
+ },
+ "public/headhacker/shop/hh_shop_special_edition_v01.webp": {
+  "code": "M06",
+  "file": "public/headhacker/shop/hh_shop_special_edition_v01.webp",
+  "bytes": 18072,
+  "status": "dibuat",
+  "note": "1200\u00d71600; topeng kanan, ruang judul kiri, pita + segel sodium (satu-satunya produk hangat dominan)"
+ },
+ "public/headhacker/screen/hh_screen_cctv_gang_v01.webp": {
+  "code": "E01",
+  "file": "public/headhacker/screen/hh_screen_cctv_gang_v01.webp",
+  "bytes": 5708,
+  "status": "sebagian",
+  "note": "view gang dari diorama A07 (render three.js 1920\u00d71080, dipotong 16:9 1280\u00d7720)"
+ },
+ "public/headhacker/screen/hh_screen_cctv_hideout_v01.webp": {
+  "code": "E01",
+  "file": "public/headhacker/screen/hh_screen_cctv_hideout_v01.webp",
+  "bytes": 4804,
+  "status": "sebagian",
+  "note": "view depan Hideout dari pintu B01 (render three.js 1920\u00d71080, 1280\u00d7720)"
+ }
+}
